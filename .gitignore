@@ -1,0 +1,50 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# Python
+venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / JS / TS
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+test-index.js
+updateSheet-depreciated.js
+scapePageDepreciated.js
+index2.js
+
+
+# Java / Gradle / Maven
+target/
+out/
+*.class
+*.log
+*.war
+*.ear
+*.jar
+
+# Playwright / Selenium artifacts
+playwright-report/
+test-results/
+screenshots/
+videos/
+
+# Misc
+*.log
+.env.local
+.env.*
+credentials.json

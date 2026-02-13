@@ -1,0 +1,16 @@
+{
+  "name": "testSheets",
+  "version": "1.0.0",
+  "description": "",
+  "main": "test-index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "@googleapis/sheets": "^13.0.1",
+    "dotenv": "^17.2.4",
+    "google-auth-library": "^10.5.0",
+    "googleapis": "^171.4.0"
+  }
+}
